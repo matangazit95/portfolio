@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Matan Gazit GTM projects</title>
+<meta name="claude:search" content="A one-page pastel portfolio of go-to-market engineering projects: a donor research and scoring tool, an outbound engine, an AI sales-prep kit and a CRM migration. It opens with a row of four project cards, then a card per project with the problem, what was built, what was learned, key figures and charts. Also called a GTM portfolio or case studies page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fcfbff;--ink:#1f2340;--soft:#5b6080;--panel:#f3f1fb;--blue:#d3d8ff;--deep:#4b56c4;--coral:#ffb9a5;--coralink:#c9533a;--peach:#ffe6dd;--line:#e4e1f1}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 17px/1.65 "Lexend",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(36px,5vw,80px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3,h4{font-weight:600;line-height:1.08;margin:0;letter-spacing:-.01em}
+b,strong{font-weight:500}
+a{color:inherit}
+.todo{border:2px dashed #c9a800;background:#fff8c2;color:#4a3f00;padding:10px 14px;border-radius:10px;font-size:15px;margin:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--blue);color:var(--ink);position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-12vw;top:-18vw;width:46vw;height:46vw;border-radius:50%;border:clamp(30px,5vw,70px) solid rgba(255,255,255,.45);pointer-events:none}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;font-size:15px;position:relative;z-index:1}
+.top b{font-weight:600;font-size:17px}
+.top nav{display:flex;gap:22px;flex-wrap:wrap}
+.top nav a{text-decoration:none;opacity:.85}.top nav a:hover{opacity:1;text-decoration:underline}
+.intro{position:relative;z-index:1;margin-top:clamp(36px,6vw,80px);max-width:820px}
+.intro h1{font-size:clamp(36px,5.2vw,58px);font-weight:600}
+.intro p{font-size:clamp(17px,1.6vw,20px);margin:22px 0 0;max-width:38em;color:var(--soft)}
+.hero .todo{position:relative;z-index:1;margin-top:18px;display:inline-block}
+</style>
+<header class="hero band">
+<div class="wrap">
+<div class="top"><b>Matan Gazit</b><nav><a href="#projects">Projects</a><a href="#background">Background</a><a href="#contact">Contact</a></nav></div>
+<div class="intro">
+<h1>I figure out who to sell to, and build the tools that find them.</h1>
+<p>I'm Matan, a product manager who moved into go-to-market. In my previous roles I've done the same thing in different worlds: figure out who to go after, build the system that finds and scores them, and reach out myself. My turning point was PollyMatch, a donor research tool I built for my team. That's when I realised that with AI I don't have to settle for a tool that almost fits. I can build exactly the one the work needs.</p>
+</div>
+</div>
+</header>
+
+<style>
+#glance{background:var(--blue);padding-top:0}
+#glance h2{font-size:15px;font-weight:500;color:var(--soft);margin-bottom:16px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}
+.cards a{display:block;text-decoration:none;background:rgba(255,255,255,.6);border-radius:18px;padding:16px 18px;transition:background .2s}
+.cards a:hover,.cards a:focus-visible{background:#fff;outline:none}
+.cards b{display:block;font-size:17px;font-weight:600}
+.cards span{display:block;font-size:14px;color:var(--soft);margin-top:6px;line-height:1.4}
+</style>
+<section class="band" id="glance">
+<div class="wrap">
+<h2>Four projects. Click one to jump to it.</h2>
+<div class="cards" id="cards"></div>
+</div>
+</section>
+
+<style>
+#projects{padding-top:clamp(48px,6vw,96px)}
+.sech{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:clamp(20px,3vw,36px)}
+.sech h2{font-size:clamp(30px,3.6vw,44px)}
+.sech p{margin:0;color:var(--soft);max-width:30em}
+.proj{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(20px,3vw,44px);background:var(--panel);border-radius:24px;padding:clamp(22px,3.4vw,48px);margin-bottom:clamp(18px,2.4vw,28px)}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:500;color:var(--deep);margin-bottom:14px}
+.kicker::before{content:"";width:12px;height:12px;border-radius:50%;background:#fff;border:3px solid var(--coral)}
+.proj h3{font-size:clamp(26px,2.8vw,36px)}
+.ctx{color:var(--soft);font-size:16px;line-height:1.5;margin:16px 0 0}
+.story{font-size:clamp(18px,1.6vw,20px);font-weight:400;line-height:1.6;margin:34px 0 0;padding-left:18px;border-left:4px solid var(--coral)}
+.proj h4{font-size:15px;font-weight:600;margin:24px 0 8px}
+.proj p{margin:0}
+.steps{list-style:none;margin:0;padding:0;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:30px minmax(0,1fr);gap:12px;margin:0 0 10px}
+.steps li::before{content:counter(s);width:30px;height:30px;border-radius:50%;background:var(--blue);color:var(--deep);font-size:14px;font-weight:600;display:grid;place-items:center}
+.me{margin-top:16px;font-size:15px;color:var(--soft)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.tags span{background:var(--bg);border:1px solid var(--line);border-radius:20px;padding:4px 12px;font-size:14px}
+.side{display:flex;flex-direction:column;gap:14px}
+.fig{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,130px),1fr));gap:10px}
+.fig div{background:var(--bg);border-radius:16px;padding:16px}
+.fig b{display:block;white-space:nowrap;font-size:clamp(22px,2vw,28px);font-weight:600;color:var(--coralink);line-height:1.1}
+.fig span{display:block;font-size:14px;color:var(--soft);margin-top:6px;line-height:1.4}
+.chart{display:block;width:100%;height:auto;border-radius:16px;background:#fff;padding:8px}
+.shot{border:2px dashed #c9a800;border-radius:16px;aspect-ratio:16/10;display:grid;place-items:center;text-align:center;padding:16px;font-size:15px;background:#fffbe0;color:#4a3f00}
+@media(max-width:900px){.proj{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="projects" style="padding-bottom:clamp(20px,3vw,40px)">
+<div class="wrap">
+<div class="sech"><h2>Projects</h2><p>Each one: the story, then how it works.</p></div>
+<div id="list"></div>
+</div>
+</section>
+
+<style>
+#background h2{font-size:clamp(30px,3.6vw,44px);margin-bottom:24px}
+.roles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px}
+.roles div{border-top:4px solid var(--coral);padding-top:16px}
+.roles b{display:block;font-size:20px;font-weight:600}
+.roles span{color:var(--soft);font-size:15px}
+.roles p{margin:8px 0 0;font-size:16px}
+</style>
+<section class="band" id="background">
+<div class="wrap">
+<h2>Background</h2>
+<div class="roles">
+<div><b>PollyLabs</b><span>Product &amp; GTM Lead, 2026 to now</span><p>Leading PollyReg, a new compliance product for US nonprofits, end to end: market, pricing, outreach, CRM and AI agents.</p></div>
+<div><b>TIP Ventures</b><span>Freelance, 2026</span><p>Built the criteria for which deep-tech companies fit an expansion to Taiwan, scored them, reached out cold to their C-level executives and presented the opportunity.</p></div>
+<div><b>Storee.AI</b><span>Product Manager, 2023 to 2025</span><p>Led product for an AI agent used by large retail chains on the shop floor; three enterprise clients signed after acceptance testing.</p></div>
+<div><b>Rafael</b><span>System Integration Leader, 2014 to 2018</span><p>Made complex systems from several engineering teams and outside suppliers work together, from concept to delivery.</p></div>
+</div>
+</div>
+</section>
+
+<style>
+#contact{background:var(--peach);color:var(--ink)}
+#contact .wrap{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap}
+#contact h2{font-size:clamp(30px,4vw,48px);max-width:14em}
+#contact p{margin:10px 0 0}
+#contact ul{list-style:none;padding:0;margin:0;font-size:18px;font-weight:400}
+#contact li{margin:6px 0}
+</style>
+<footer class="band" id="contact">
+<div class="wrap">
+<div><h2>Happy to walk through any of these.</h2><p>Based in Cologne, Germany.</p></div>
+<ul>
+<li>Email: matangazit95@gmail.com</li>
+<li><a href="https://www.linkedin.com/in/matan-gazit">linkedin.com/in/matan-gazit</a></li>
+</ul>
+</div>
+</footer>
+
+<script>
+{
+const P=[
+{t:"PollyMatch, a donor research and scoring tool",g:"PollyMatch",gl:"Donor research and scoring tool, from prototype to production",st:'Our team kept meeting interesting people at conferences and events. Each time, someone had to search the web to find out who they were, how much they could give and whether our work would matter to them. I wanted one place that answers this the same way every time. So I designed a scoring framework and built a tool around it: you type a name, and it researches the person from public sources and returns a profile with a score and the best way to reach them. We used it before conferences, so the CEO knew who to focus on, and to build watch lists of major donors for later. It was the first time I really understood that with AI, I can build exactly the tool I need.',
+c:"PollyLabs, 2026. An in-house tool, used by the CEO, the engineer and me.",
+p:"",
+b:["Search a name, with optional context such as role, company or LinkedIn","Claude or Gemini runs the screening and the deep research, whichever costs fewer credits; Perplexity searches the web; ProPublica supplies foundations' 990 filings","Each prospect is scored on five criteria: giving capacity, mission fit, style fit, accessibility and timing, with weights the admin can change for each search","Strict evidence rules: when the evidence is unclear the score goes down, and timing only counts signals from the last 12 months","A screening summary first, a deep dive per criterion on request, saved runs, an admin console and a sync to Google Sheets"],
+l:"The weights aren't fixed: when we searched for very large donors, giving capacity got double weight. Accessibility is the one score the AI can't really know, so the team checks it by hand. On important names we ran Claude and Gemini side by side; neither was consistently better, so for key prospects we use both and compare.",
+me:"I designed the scoring framework, built the prototype with Claude and moved it to GitHub. Our software engineer moved it to Azure and handled hosting, logins and security.",
+f:[["150","people researched, not counting tests"],["5","weighted criteria, adjustable per search"],["3","people on the team using it"]],
+tools:["Claude API","Gemini","Perplexity","ProPublica","GitHub","Google Sheets"],
+todo:"",
+img:[["pollymatch-search.png","PollyMatch search screen: a name field, a context field and a Run Deep Research button"],["pollymatch-scores.png","A PollyMatch score card: five weighted criteria with bars and a weighted total of 28"]],shot:""},
+{t:"Outbound engine for a new compliance product",g:"Outbound engine",gl:"Market sizing, scoring and outreach for a new product",st:"I led PollyReg's go-to-market from day one, and the first question was simple: who needs this, and how many of them are there? Our first estimate said about 840 charities, but it didn't match other research. When I checked our data tool against real IRS filings, I found three filters that were wrong: one picked up mostly small charities, one let private foundations in, and one cut out real prospects. With them fixed, the market was 1,879 charities, more than twice as big. The outreach then taught us something the plan didn't expect: one funder's 9 introductions led to more discovery calls than 116 cold emails. That's why we added a channel-partner track next to cold email.",c:"PollyLabs, September to December 2026. PollyReg files state charity registrations for US nonprofits.",
+p:"A new product with no sales team needed to know exactly who needs it, how many of them exist, and how to reach them.",
+b:["Sized the market from IRS Form 990 data, checking our internal data tool against real filings with a Python script","Designed a prospect score (warm connection, trigger events, cost pain, public support, deal size) and revised it after testing it against real replies","Built the lead lists with Python, Apollo and Google Sheets, and packaged the batch workflow as a reusable Claude skill","Wrote a three-email sequence that opens with the state count from the prospect's own filing","Caught a deliverability problem (DKIM on Google's default key, mail-tester 6 of 10), paused sends and wrote the fix for the domain admin"],
+l:"The score was revised after testing it against real replies: fundraising share and staff count turned out to be unreliable signals, so I dropped them. A deliverability check found our emails signed with Google's default DKIM key (mail-tester 6 of 10), so I paused the sends and wrote the exact fix for the domain admin.",
+me:"",
+f:[["1,879","qualifying charities, up from about 840"],["116 → 3","cold emails to discovery calls"],["9 → 5+","warm intros to discovery calls"]],
+tools:["Python","IRS Form 990 data","Apollo","Google Sheets","Claude skills"],
+todo:"",
+img:[["market.png","Waterfall chart: 4,606 charities in 10+ states narrow to 1,879 qualified, above the first estimate of about 840"],["cold-warm.png","Bar chart: 3% of cold emails became discovery calls, against at least 56% of one funder's intros"]],shot:""},
+{t:"Sales-prep kit",g:"Sales-prep kit",gl:"Tax ID in, breakdown, email and call deck out",st:'Every time a nonprofit answered our email, the next step was the same manual work: find every state it files in, work out when each one renews, then write a reply and get ready for the call. So I turned it into a Claude skill. I give it the tax ID, and it gives back a branded state-by-state breakdown, a reply email, call notes and a call deck. The first real breakdown had one wrong renewal date. I fixed it on the call, and since then every state rule needs a source.',c:"PollyLabs, September to November 2026. A Claude skill with scripts, run with one human step.",
+p:"Before each call, someone had to work out every state a prospect must renew in and when, then write a reply, call notes and a deck by hand.",
+b:["Input: the prospect's tax ID. A local Python script reads which states it files in from its public 990","A script works out renewal dates from a sourced state-rules file and creates a branded state-by-state PDF, flagging deadlines inside 90 days","Drafts a plain reply email and private call notes from templates","Builds a discovery or demo call deck with speaker notes, and two findings slides after each call","Every output is rendered to images and checked visually before it goes out"],
+l:'ProPublica blocks automated access, so the script reads the rendered pages on my machine and I pass the output in. Every output is rendered to images and checked by eye before it goes out, and template changes are re-tested on an earlier prospect before repackaging.',
+me:"I designed and ran the workflow and researched the state rules; Claude wrote and packaged the code under my direction.",
+f:[["10","prospects with a discovery deck"],["3","state breakdowns sent to prospects"]],
+tools:["Claude","Claude skills","Python","Google Slides","Notion"],
+todo:"",
+img:[["kit-990.png","Discovery deck slide: a hex map of the 27 states listed on the prospect's 2024 Form 990, with the question: does this match what you know?"],["kit-renewals.png","Discovery deck slide: the next 12 months of renewal deadlines by state, with 11 states sharing one date, May 15"]],shot:""},
+{t:"CRM migration to Attio",g:"CRM migration",gl:"Four sources merged into Attio without losing data",st:"Our contacts were spread across four places, with different details for the same people, and most rows in the old CRM didn't even have an email. I picked Attio, designed the data model, and matched the records step by step: exact email first, then names, then careful fuzzy matching. I'd rather miss a match than merge two different people, so the matcher refused 294 weak candidates. A month later I ran an audit and found 219 new contacts nobody on the team could see, so I added a weekly view to catch them.",c:"PollyLabs, July to November 2026. Contacts moved from Notion and a newsletter list into Attio.",
+p:"Contacts lived in four places that didn't agree, and only about 28% of the old CRM rows had an email, so most couldn't be matched reliably.",
+b:["Compared Attio, HubSpot, Pipedrive, folk and Bloomerang; chose Attio Plus for its people-first model at under half the price of Pro","Designed the data model around People, with one Source field that decides which team view a contact lands in","Matched records in tiers: exact email, exact and reversed names, Hebrew names converted to Latin letters, then fuzzy matching with safeguards against false pairs","Ran the import and two rounds of duplicate merges, writing conflicting values onto the surviving record through the API first so nothing was lost","Wrote the setup guide, an interactive migration guide and a one-page handover for the team"],
+l:'Merges change record IDs, so every worklist was keyed on email. A broad delete filter matched 25 real people out of 78, so deletes now tag the exact set and check the count first. Conflicting values were written onto the surviving record through the API before each merge, so nothing was lost.',
+me:"I led, made the calls and checked every import, merge and delete; Claude wrote the Python matching scripts and made the API writes under my direction.",
+f:[["2,194","contact records moved into Attio"],["300+","duplicate people merged"],["219","hidden contacts found"]],
+tools:["Attio","Attio API","Python","Notion"],
+todo:"",
+img:[["crm-model.png","Diagram: contact sources flow into Attio People and Companies; the Source field decides which team view each contact lands in"],["matching.png","Bar chart: of 1,073 matches, 916 by exact email, 95 exact name, 37 email prefix, 25 fuzzy name; 294 near-matches refused"]],shot:""}
+];
+const e=s=>String(s).replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
+document.getElementById('cards').innerHTML=P.map((x,i)=>`<a href="#p${i+1}"><b>${e(x.g)}</b><span>${e(x.gl)}</span></a>`).join('');
+document.getElementById('list').innerHTML=P.map((x,i)=>`
+<article class="proj" id="p${i+1}">
+<div>
+<div class="kicker">${e(x.c.split('.')[0])}</div>
+<h3>${e(x.t)}</h3>
+<p class="ctx">${e(x.c.split('.').slice(1).join('.').trim())}</p>
+<p class="story">${e(x.st)}</p>
+<h4>How it works</h4>
+<ol class="steps">${x.b.map(s=>`<li><span>${e(s)}</span></li>`).join('')}</ol>
+${x.me?`<p class="me"><b>My part:</b> ${e(x.me)}</p>`:''}
+<div class="tags">${x.tools.map(s=>`<span>${e(s)}</span>`).join('')}</div>
+</div>
+<div class="side">
+${x.f.length?`<div class="fig">${x.f.map(([n,s])=>`<div><b>${e(n)}</b><span>${e(s)}</span></div>`).join('')}</div>`:''}
+${(x.img||[]).map(([src,alt])=>`<img class="chart" src="${e(src)}" alt="${e(alt)}">`).join('')}
+${x.shot?`<div class="shot">${e(x.shot)}</div>`:''}
+${x.todo?`<p class="todo">${e(x.todo)}</p>`:''}
+</div>
+</article>`).join('');
+}
+</script>
+</body>
+</html>
